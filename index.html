@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8"><title></title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preload" href="./fonts/Tiny5.ttf" as="font" type="font/ttf" crossorigin>
+  <script type="module" crossorigin src="./assets/index-Bm_u1x9K.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-uc5aw59t.css">
+</head><body>
+<main class="app">
+<header class="top"><h1 id="title"><span id="tier"></span></h1><div class="num" id="money"></div><div id="rate"></div><div id="goal" aria-live="polite"></div><div class="snd-wrap" id="snd-wrap"><button class="mini" id="snd" aria-expanded="false" aria-controls="snd-panel"></button>
+<div class="snd-panel" id="snd-panel" hidden><button class="mini" id="snd-toggle"></button>
+<label><span id="vol-rain-label"></span><input type="range" id="vol-rain" min="0" max="1" step="0.05"></label>
+<label><span id="vol-machine-label"></span><input type="range" id="vol-machine" min="0" max="1" step="0.05"></label>
+<label><span id="vol-melody-label"></span><input type="range" id="vol-melody" min="0" max="1" step="0.05"></label></div></div></header>
+<section class="stage">
+<div class="bed"><canvas id="sheet"></canvas></div>
+<div class="tray"><div class="blueprint empty" id="blueprint"><span class="bp-title" id="bp-title"></span><div id="pieces"></div><small id="bp-note"></small></div><div class="fill"><p><span id="fill-label"></span><span id="pct"></span></p><div class="bar" id="fill-bar"><i id="fi"></i></div><small id="ft"></small></div></div>
+<div class="ln"><canvas id="line"></canvas></div>
+</section>
+<aside class="shop"><section class="counter" id="counter"><canvas id="customer" aria-hidden="true"></canvas>
+<div class="bubble" id="bubble" aria-live="polite" hidden><p class="bubble-head"><b id="bubble-who"></b><i id="bubble-new" hidden></i></p><p id="bubble-text"></p><p class="pay" id="bubble-pay"></p>
+<div class="bubble-actions" id="bubble-actions"><button class="mini" id="accept"></button><button class="mini" id="decline"></button></div></div></section>
+<div id="ups"></div><button id="sell" hidden></button>
+<div class="foot"><button class="mini" id="mode"></button><button class="mini" id="reset"></button></div></aside>
+</main>
+</body></html>
